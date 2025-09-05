@@ -1,0 +1,9 @@
+# Docker volumes
+docker/volume/
+
+# Node/Rust/npm/target и прочие билд-папки
+target/
+node_modules/
+
+# Логи
+*.log
