@@ -1,9 +1,44 @@
-# Docker volumes
+# =====================
+# Docker
+# =====================
 docker/volume/
 
-# Node/Rust/npm/target и прочие билд-папки
-target/
+# =====================
+# Node.js
+# =====================
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Логи
+# =====================
+# Rust
+# =====================
+target/
+
+# =====================
+# Logs
+# =====================
 *.log
+*.tmp
+*.out
+
+# =====================
+# Build / Cache
+# =====================
+dist/
+build/
+.cache/
+
+# =====================
+# IDE / Editor
+# =====================
+.vscode/
+.idea/
+*.swp
+
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
