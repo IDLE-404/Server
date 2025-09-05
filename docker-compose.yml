@@ -6,8 +6,8 @@ services:
       context: .
       dockerfile: docker/php/Dockerfile
     volumes:
-      - .:/var/www
-    working_dir: /var/www/schedule-kit 
+      - ./schedule-kit:/var/www
+    working_dir: /var/www
     depends_on:
       - mysql
 
