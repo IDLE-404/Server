@@ -9,4 +9,8 @@ class AdminController extends Controller
     public function dashboard(){
         return view("admin.dashboard");
     }
+
+    public function register_student(){
+        return view("admin.register_student");
+    }
 }

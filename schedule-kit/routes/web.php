@@ -21,6 +21,7 @@ Route::post('/login', [AuthController::class, "login"])->name("login");
 Route::post('/logout', [AuthController::class, "logout"])->name('logout');
 
 Route::get('/admin', [AdminController::class, "dashboard"])->name("admin.dashboard");
+Route::get('/register_student', [AdminController::class, "register_student"])->name("admin.register_student");
 
 
 Route::get('/dispatcher', [DispatcherController::class, "main"])->name("dispatcher");

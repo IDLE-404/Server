@@ -13,13 +13,13 @@ return new class extends Migration
             $table->unsignedBigInteger('course_semester_plan_id')->nullable()->after('id');
             $table->unsignedBigInteger('by_curriculum_id')->nullable()->after('course_semester_plan_id');
             $table->unsignedBigInteger('current_academic_year_id')->nullable()->after('by_curriculum_id');
-            // $table->unsignedBigInteger('semester_id')->nullable()->after('current_academic_year_id');
+            $table->unsignedBigInteger('semester_id')->nullable()->after('current_academic_year_id');
 
             // Определяем foreign keys
             $table->foreign('course_semester_plan_id')->references('id')->on('course_semester_plans')->nullOnDelete();
-            $table->foreign('by_curriculum_id')->references('id')->on('by_curriculums')->nullOnDelete();
+            $table->foreign('by_curriculum_id')->references('id')->on('by_curricula')->nullOnDelete();
             $table->foreign('current_academic_year_id')->references('id')->on('current_academic_years')->nullOnDelete();
-            // $table->foreign('semester_id')->references('id')->on('semesters')->nullOnDelete();
+            $table->foreign('semester_id')->references('id')->on('semesters')->nullOnDelete();
         });
     }
 

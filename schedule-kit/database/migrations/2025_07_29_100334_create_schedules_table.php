@@ -28,6 +28,7 @@ return new class extends Migration
             $table->foreignIdFor(Semester::class)->constrained()->cascadeOnDelete();
             $table->foreignIdFor(Holiday::class)->constrained()->cascadeOnDelete();
             $table->foreignIdFor(SubgroupAssignments::class)->nullable()->constrained()->nullOnDelete();
+            $table->foreignIdFor(CurrentAcademicYear::class)->constrained()->cascadeOnDelete();
 
             $table->enum('day_of_week', ['Пн', 'Вт', 'Ср', 'Чт', 'Пт']);
             $table->unsignedTinyInteger('lesson_number'); // 1-я пара, 2-я и т.д.
