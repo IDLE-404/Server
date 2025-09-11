@@ -1,0 +1,23 @@
+/* Градиентный фон + layout */
+.gradient {
+  height: 100vh;
+  display: flex;
+  background-image: linear-gradient(to left, #c8cbe6, #e9f7c7);
+}
+
+/* Сайдбар (Dashboard) */
+.dashboard_container {
+  width: 300px;
+  background-color: white;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.1);
+  border-top-right-radius: 2rem;
+  border-bottom-right-radius: 2rem;
+  padding: 1rem 0;
+}
+
+/* Контент */
+.adminContent {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+}
