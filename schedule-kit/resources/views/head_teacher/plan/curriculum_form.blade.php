@@ -7,10 +7,10 @@
             <table border="1">
                 <caption>
                     Учебный план на
-                    <input type="date" id="period_start" name="period_start_year" min="2023-01-01" max="2025-12-31"
+                    <input type="date" id="period_start" name="period_start_year" min="2023-01-01" max="2030-12-31"
                         value="2024-09-01">
                     -
-                    <input type="date" id="period_end" name="period_end_year" min="2023-01-01" max="2025-12-31"
+                    <input type="date" id="period_end" name="period_end_year" min="2023-01-01" max="2030-12-31"
                         value="2025-08-06">
                     учебный год<br>
                     по специальности
