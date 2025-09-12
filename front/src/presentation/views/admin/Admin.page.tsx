@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import Dashboard from './components/dashboard/Dashboard';
 import styles from './styles/Style.module.css';
 import SelectUser from './components/selectUser/SelectUser';
