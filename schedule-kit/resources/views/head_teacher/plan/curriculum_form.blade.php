@@ -41,18 +41,18 @@
                         <th rowspan="1" colspan="5">На текущий год</th>
                         <th rowspan="1" colspan="14">Какой семестр:<input type="number" name="number_semester1" style="width:100px;"> семестр.
                         Начало - конец семестра
-                        <input type="date" id="period_start_sem1" name="period_start_sem1" min="2023-01-01" max="2025-12-31"
+                        <input type="date" id="period_start_sem1" name="period_start_sem1" min="2023-01-01" max="2030-12-31"
                         value="2024-09-01">
                         -
-                        <input type="date" id="period_end_sem1" name="period_end_sem1" min="2023-01-01" max="2025-12-31"
+                        <input type="date" id="period_end_sem1" name="period_end_sem1" min="2023-01-01" max="2030-12-31"
                         value="2025-08-06">
                         </th>
                         <th rowspan="1" colspan="14">Какой семестр:<input type="number" name="number_semester2" style="width:100px;"> семестр.
                         Начало - конец семестра
-                        <input type="date" id="period_start_sem2" name="period_start_sem2" min="2023-01-01" max="2025-12-31"
+                        <input type="date" id="period_start_sem2" name="period_start_sem2" min="2023-01-01" max="2030-12-31"
                         value="2024-09-01">
                         -
-                        <input type="date" id="period_end_sem2" name="period_end_sem2" min="2023-01-01" max="2025-12-31"
+                        <input type="date" id="period_end_sem2" name="period_end_sem2" min="2023-01-01" max="2030-12-31"
                         value="2025-08-06">
                         </th>
                         <th rowspan="3">Всего за уч.год</th>

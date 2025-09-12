@@ -11,8 +11,19 @@ const dashboardItems = [
   { id: 6, icon: <MdGroup />, href: "/groups", title: "Создать группу" },
 ];
 
+interface DashboardProps {
+  setSelectedSection: (id: number) => void;
+  openErrorModal: () => void;
+}
 
-const Dashboard = () => {
+const Dashboard: React.FC<DashboardProps> = ({ setSelectedSection, openErrorModal }) => {
+  const [activeButton, setActiveButton] = useState<number>(1);
+
+  const handleButtonClick = (id: number) => {
+    setSelectedSection(id);
+    setActiveButton(id);
+  };
+
   return (
     <div className={styles.dashboard_container}>
       <div className={styles.logo}>
@@ -23,13 +34,18 @@ const Dashboard = () => {
       <div className={styles.dashboard_context}>
         {dashboardItems.map((item) => (
           <div key={item.id} className={styles.dashboard_item}>
-            <button>{item.icon} {item.title}</button>
+            <button
+              onClick={() => handleButtonClick(item.id)}
+              className={activeButton === item.id ? styles.active : ""}
+            >
+              {item.icon} {item.title}
+            </button>
           </div>
         ))}
       </div>
       <div className={styles.dashboard_help}>
         <div className={styles.dashboard_item_help}>
-          <button className={styles.help}>
+          <button className={styles.help} onClick={openErrorModal}>
             <span className={styles.icon}><MdLibraryBooks /></span>
             Сообщить об ошибке
           </button>
@@ -47,3 +63,5 @@ const Dashboard = () => {
 };
 
 export default Dashboard;
+
+

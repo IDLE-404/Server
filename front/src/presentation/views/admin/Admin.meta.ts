@@ -1,6 +1,6 @@
 const meta = {
     path: "/admin",
-    layout: "home"
+    layout: "admin"
 };
 
 export default meta;
