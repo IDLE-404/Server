@@ -21,7 +21,7 @@ return new class extends Migration
             $table->foreignIdFor(Specialty::class)->constrained()->cascadeOnDelete();
             $table->foreignIdFor(Group::class)->constrained()->cascadeOnDelete();
             $table->foreignIdFor(Module::class)->constrained()->cascadeOnDelete();
-            $table->foreignIdFor(Subject::class)->constrained()->cascadeOnDelete(); 
+            $table->foreignIdFor(Subject::class)->nullable()->constrained()->nullOnDelete()->cascadeOnUpdate();
             $table->foreignIdFor(Teacher::class)->constrained()->cascadeOnDelete();
             $table->unsignedTinyInteger('control_work_hours')->nullable();
             $table->unsignedSmallInteger('hours_by_year')->nullable();

@@ -195,7 +195,7 @@ class CurriculumController extends Controller
             'specialty_id' => 'required|exists:specialties,id',
             'group_id' => 'required|exists:groups,id',
             'module_id' => 'required|exists:modules,id',
-            'subject_id' => 'required|exists:subjects,id',
+            'subject_id' => 'nullable|exists:subjects,id',
             'teacher_id' => 'required|exists:teachers,id',
             'period_start_year' => 'nullable|date',
             'period_end_year' => 'nullable|date',

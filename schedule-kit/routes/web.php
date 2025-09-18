@@ -12,6 +12,7 @@ use App\Http\Controllers\HeadTeacherController;
 use App\Http\Controllers\IndexController;
 use App\Http\Controllers\SemesterController;
 use App\Http\Controllers\SpecialtyController;
+use App\Http\Controllers\ScheduleController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [IndexController::class, "index"])->name("index");
@@ -27,7 +28,7 @@ Route::get('/register_student', [AdminController::class, "register_student"])->n
 Route::get('/dispatcher', [DispatcherController::class, "main"])->name("dispatcher");
 
 // Кабинет завуча
-Route::get('/haed_teacher', [HeadTeacherController::class, "main"])->name("haed_teacher");
+Route::get('/head_teacher', [HeadTeacherController::class, "main"])->name("head_teacher");
 Route::get('/curriculum', [CurriculumController::class, "create"])->name("curriculum_form");
 Route::post('/curriculum', [CurriculumController::class, "store"])->name("curriculum.store");
 
@@ -41,3 +42,7 @@ Route::get('/semester', [SemesterController::class, "create"])->name("semester")
 Route::get('/specialties/create', [SpecialtyController::class, 'create'])->name('specialties.create');
 Route::post('/specialties', [SpecialtyController::class, 'store'])->name('specialties.store');
 Route::get('/specialties', [SpecialtyController::class, 'index'])->name('specialties.index');
+
+Route::get('/head_teacher/schedule', [ScheduleController::class, 'index'])->name('head_teacher.schedule.index');
+Route::get('/head_teacher/schedule/create', [ScheduleController::class, 'create'])->name('head_teacher.schedule.create');
+Route::post('/head_teacher/schedule', [ScheduleController::class, 'store'])->name('head_teacher.schedule.store');
