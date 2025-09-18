@@ -120,7 +120,7 @@
                             <select name="subject_id" style="width: 300px;">
                                 <option value="">-- Не выбрано --</option>
                                 @foreach ($subject as $subjects)
-                                    <option value="{{ $subjects->id }}">{{ $subjects->subject_index }}.{{ $subjects->name }}</option>
+                                    <option value="{{ $subjects->id }}" {{ old('subject_id') == $subjects->id ? 'selected' : '' }}>{{ $subjects->subject_index }}.{{ $subjects->name }}</option>
                                 @endforeach
                             </select>
                         </td>
